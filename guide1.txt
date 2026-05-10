@@ -1,0 +1,18 @@
+Compile:
+gcc program.c
+
+Run:
+./a.out
+
+Example:
+Enter number of vertices: 5
+Enter adjacency matrix:
+0 1 0 1 0
+1 0 1 1 1
+0 1 0 0 1
+1 1 0 0 1
+0 1 1 1 0
+
+Output:
+Hamiltonian Cycle Exists:
+0 1 2 4 3 0	

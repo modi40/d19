@@ -1,0 +1,12 @@
+Compile:
+gcc program.c
+
+Run:
+./a.out
+
+Example Output:
+Board Configuration:
+. . Q .
+Q . . .
+. . . Q
+. Q . .
